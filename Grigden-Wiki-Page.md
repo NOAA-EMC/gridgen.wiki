@@ -6,6 +6,7 @@ The WAVEWATCH III<sup>&reg;</sup> code is also on github and can be found at htt
 
 **Gridgen Code Manager**: Ali.Abdolali@noaa.gov 
 
+[gridgen Manual](files/grid_generation.pdf) (Download Only)
 
 
 
